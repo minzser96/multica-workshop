@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 import { PrimaryNav } from "./primary-nav";
 import { StatusPill } from "../ui/status-pill";
+import { LoginTrigger } from "./login-trigger";
 
 type AppShellProps = {
   children: ReactNode;
@@ -42,6 +43,7 @@ export function AppShell({ children }: AppShellProps) {
             </p>
           </div>
           <div className="shell-status">
+            <LoginTrigger />
             <StatusPill tone="info">Live workspace</StatusPill>
             <span className="shell-status-note">Next.js App Router</span>
           </div>
